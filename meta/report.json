@@ -1,0 +1,57 @@
+{
+  "rows": 2048,
+  "columns": 9,
+  "mean_ideal_expval_Z_global": -0.00023180098632812507,
+  "std_ideal_expval_Z_global": 0.0441011408068611,
+  "mean_noisy_expval_Z_global": -0.00032926756835937514,
+  "std_noisy_expval_Z_global": 0.04065976381977848,
+  "unique_circuits": 2048,
+  "families": {
+    "random": 445,
+    "efficient": 427,
+    "real_amplitudes": 408,
+    "hea": 406,
+    "qft": 362
+  },
+  "splits": {
+    "train": 1619,
+    "test": 220,
+    "val": 209
+  },
+  "dataset_version": "1.1.0",
+  "shards": 4,
+  "total_rows_written": 2048,
+  "coverage": {
+    "split": {
+      "test": 220,
+      "train": 1619,
+      "val": 209
+    },
+    "circuit_type_resolved": {
+      "real_amplitudes": 408,
+      "qft": 362,
+      "random": 445,
+      "hea": 406,
+      "efficient": 427
+    },
+    "circuit_type_requested": {
+      "mixed": 2048
+    },
+    "noise_type": {
+      "device": 2048
+    },
+    "entanglement": {
+      "full": 1241,
+      "None": 807
+    },
+    "backend_device": {
+      "GPU": 2048
+    },
+    "precision_mode": {
+      "double": 2048
+    },
+    "observable_mode": {
+      "mixed": 2048
+    }
+  }
+}

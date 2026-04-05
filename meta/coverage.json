@@ -1,0 +1,33 @@
+{
+  "split": {
+    "test": 220,
+    "train": 1619,
+    "val": 209
+  },
+  "circuit_type_resolved": {
+    "real_amplitudes": 408,
+    "qft": 362,
+    "random": 445,
+    "hea": 406,
+    "efficient": 427
+  },
+  "circuit_type_requested": {
+    "mixed": 2048
+  },
+  "noise_type": {
+    "device": 2048
+  },
+  "entanglement": {
+    "full": 1241,
+    "None": 807
+  },
+  "backend_device": {
+    "GPU": 2048
+  },
+  "precision_mode": {
+    "double": 2048
+  },
+  "observable_mode": {
+    "mixed": 2048
+  }
+}
